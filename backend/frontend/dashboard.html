@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Men BARBER - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <header>
+        <h1>ELEGANT MEN BARBER</h1>
+        <a href="menu.html">Volver al menú</a>
+    </header>
+
+    <main>
+
+        <h2>Dashboard - Panel de control</h2>
+
+        <section class="estadisticas">
+
+            <div class="tarjeta">
+                <h3>Total de clientes</h3>
+                <p id="totalClientes">0</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Total de servicios</h3>
+                <p id="totalServicios">0</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Total de atenciones</h3>
+                <p id="totalAtenciones">0</p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Ingresos registrados</h3>
+                <p id="totalIngresos">$0.00</p>
+            </div>
+
+        </section>
+
+        <section class="resumen">
+            <h3>Resumen de la barbería</h3>
+            <p id="resumenGeneral"></p>
+        </section>
+                <section class="ultimas-atenciones">
+            <h3>Últimas cinco atenciones</h3>
+
+            <div class="tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Servicio</th>
+                            <th>Precio</th>
+                            <th>Fecha</th>
+                            <th>Barbero</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaUltimasAtenciones">
+                        <tr>
+                            <td colspan="5">Cargando atenciones...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <button id="btnActualizar">Actualizar estadísticas</button>
+
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
